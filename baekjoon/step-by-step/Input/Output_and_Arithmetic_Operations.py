@@ -62,11 +62,14 @@
 # print((A*B)%C)
 # print(((A%C) * (B%C))%C)
 
-## 10. 2588 곱셈
-a = int(input())
-b,c,d = map(int, input())
-print(a*d)
-print(a*c)
-print(a*b)
-print(a*d+a*c*10+a*b*100)
+# ## 10. 2588 곱셈
+# a = int(input())
+# b,c,d = map(int, input())
+# print(a*d)
+# print(a*c)
+# print(a*b)
+# print(a*d+a*c*10+a*b*100)
 
+## 11. 11382 꼬마 정민
+a, b, c = map(int, input().split())
+print(a+b+c)
