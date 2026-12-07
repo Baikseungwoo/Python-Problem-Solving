@@ -67,3 +67,38 @@ print("I ate %d apples. so I was sick for %s days." % (a, b)) # 2개 이상의 �
 # %f => 실수(부동소수)
 # %% => 문자 "%" 자체
 
+
+## 포맷 코드와 숫자 함께 사용하기
+
+# 정렬과 공백
+print("%10s" % "hi")
+print("%-10sJane" % "Hi")
+
+# 소수점 표현하기
+print("%0.4f" % 3.141592) # %0.4f에서 '.'은 소수점 포인트, 그 뒤의 숫자 4는 소수점 뒤에 나올 숫자의 개수를 말한다.
+# 소수점 포인트 앞의 숫자는 문자열 전체의 길이를 의미하는데,
+# 숫자 0은 길이에 상관하지 않겠다는 의미이다.
+print("%10.4f" % 3.141592) # 이렇게 표현하면 전체 10자리 문자열에서 오른쪽 정렬하여 표현하는 것이다.
+
+
+## format 함수를 사용한 포매팅
+print("I eat {0} apples.".format(3))
+print("I ate {0} apples {1} days ago.".format(3, "five"))
+
+# 숫자 값을 가진 변수로 대입하기
+number = 3
+print("I ate {0} apples".format(number)) # 변수도 대입가능하다
+
+# format 정렬
+print("{0:<10}".format("hi")) # 왼쪽 정렬
+print("{0:>10}".format("hi")) # 오른쪽 정렬
+print("{0:^10}".format("hi")) # 가운데 정렬
+
+# format 정렬 중 공백을 문지로 채울 수 있다.
+print("{0:=^10}".format("hi")) # 가운데 정렬 & 공백 "="채움
+print("{0:!<10}".format("hi"))
+
+## f 문자열 포매팅
+age =26
+print(f'I am {age} years old.')
+
