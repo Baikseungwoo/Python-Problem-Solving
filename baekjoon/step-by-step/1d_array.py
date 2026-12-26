@@ -2,23 +2,44 @@
 
 ## 1	10807	개수 세기		133298	218025	61.597%
 # 배열을 입력받고 v를 찾는 문제
-
+a = int(input())
+b = list(map(int, input().split()))
+c = int(input())
+print(b.count(c))
 
 ## 2	10871	X보다 작은 수		227402	413069	54.463%
 # 배열을 입력받고 X보다 작은 수를 찾는 문제
-
+n,x = map(int, input().split())
+a = list(map(int, input().split()))
+b = []
+for i in a:
+    if i <x:
+        b.append(i)
+print(*b)
 
 ## 3	10818	최소, 최대		228184	491504	45.091%
 # 최솟값과 최댓값을 찾는 문제
-
+n = int(input())
+a = list(map(int, input().split()))
+print(f'{min(a)} {max(a)}')
 
 ## 4	2562	최댓값		199921	428914	45.811%
 # 최댓값이 어디에 있는지 찾는 문제
-
+a = []
+for i in range(9):
+    a.append(int(input()))
+print(max(a))
+print(a.index(max(a))+1)
 
 ## 5	10810	공 넣기		78591	149915	52.369%
 # 배열에 값을 쓰는 문제
-
+n,m = map(int, input().split())
+a = [0]*n
+for i in range(m):
+    i,j,k = map(int, input().split())
+    for x in range(i,j+1):
+        a[x-1] = k
+print(*a)
 
 ## 6	10813	공 바꾸기		74777	119147	62.894%
 # 배열의 값을 교환하는 문제
