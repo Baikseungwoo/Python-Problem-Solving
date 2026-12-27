@@ -43,7 +43,14 @@ print(*a)
 
 ## 6	10813	공 바꾸기		74777	119147	62.894%
 # 배열의 값을 교환하는 문제
-
+n,m = map(int, input().split())
+a = list(range(1,n+1))
+for i in range(m):
+    x,y = map(int, input().split())
+    p = a[x-1]
+    a[x-1] = a[y-1]
+    a[y-1] = p
+print(*a)
 
 ## 7	5597	과제 안 내신 분..?	다국어	103621	198560	51.882%
 # 과제 제출 기한이 지났습니다.
