@@ -72,10 +72,14 @@ for i in range(10):
     a.append(x%42)
 print(len(set(a)))
 
-
 ## 9	10811	바구니 뒤집기		68136	128681	52.946%
 # 배열을 뒤집는 문제
-
+n,m = map(int, input().split())
+a = list(range(1,n+1))
+for i in range(m):
+    x,y = map(int, input().split())
+    a[x-1:y] = a[x-1:y][::-1]
+print(*a)
 
 ## 10	1546	평균	스페셜 저지	187830	365021	50.851%
 # 평균을 조작하는 문제
