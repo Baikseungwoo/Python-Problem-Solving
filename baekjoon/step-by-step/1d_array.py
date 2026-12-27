@@ -83,3 +83,8 @@ print(*a)
 
 ## 10	1546	평균	스페셜 저지	187830	365021	50.851%
 # 평균을 조작하는 문제
+n = int(input())
+a = list(map(int, input().split()))
+m = max(a)
+b = list(map(lambda x: x/m*100, a))
+print(sum(b)/len(b))
